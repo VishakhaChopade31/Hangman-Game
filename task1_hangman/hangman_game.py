@@ -11,7 +11,7 @@ Features:
 - Input validation
 - Win/Loss detection
 
-Author: CodeAlpha Intern
+Author: Vishakha
 """
 
 import random
